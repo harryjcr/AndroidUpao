@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listaCrimenesFragment">
+
+    <fragment
+        android:id="@+id/listaCrimenesFragment"
+        android:name="com.cas_harry.registrocriminal.control.ListaCrimenesFragment"
+        android:label="@string/titulo_registro_criminal"
+        tools:layout="@layout/fragment_lista_crimenes">
+        <action
+            android:id="@+id/action_listaCrimenesFragment_to_crimenFragment"
+            app:destination="@id/crimenFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/crimenFragment"
+        android:name="com.cas_harry.registrocriminal.control.CrimenFragment"
+        android:label="Detalle del Crimen"
+        tools:layout="@layout/fragment_crimen">
+        <argument
+            android:name="crimenId"
+            app:argType="string" />
+        <action
+            android:id="@+id/mostrarCalendario"
+            app:destination="@id/datePickerFragment" />
+        <action
+            android:id="@+id/mostrarReloj"
+            app:destination="@id/timePickerFragment" />
+    </fragment>
+
+    <dialog
+        android:id="@+id/datePickerFragment"
+        android:name="com.cas_harry.registrocriminal.control.DatePickerFragment"
+        android:label="Seleccionar Fecha" />
+
+    <dialog
+        android:id="@+id/timePickerFragment"
+        android:name="com.cas_harry.registrocriminal.control.TimePickerFragment"
+        android:label="Seleccionar Hora" />
+
+</navigation>

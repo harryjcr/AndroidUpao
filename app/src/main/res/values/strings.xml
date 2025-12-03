@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">RegistroCriminal</string>
+    <string name="pista_titulo_crimen">Ingrese un título para el crimen</string>
+    <string name="etiqueta_titulo_crimen">Título</string>
+    <string name="etiqueta_detalle_crimen">Detalle</string>
+    <string name="etiqueta_crimen_resuelto">Resuelto</string>
+    <string name="crimen_resuelto_descripcion">Crimen resuelto</string>
+    <string name="btn_registrar_crimen">Registrar Crimen</string>
+    <string name="titulo_registro_criminal">Registro Criminal</string>
+    <string name="titulo_date_icker">Fecha del crimen</string>
+    <string name="etiqueta_hora_crimen">Hora</string>
+    <string name="nuevo_crimen">Nuevo Crimen</string>
+    <string name="eliminar_crimen">Eliminar Crimen</string>
+    <string name="no_hay_crimenes">No hay crimenes registrados</string>
+    <string name="agregar_crimen">Agregar Crimen</string>
+    <string name="btn_sospechoso">Seleccionar sospechoso</string>
+    <string name="btn_llamar_sospechoso">Llamar sospechoso</string>
+    <string name="btn_reporte">Enviar reporte</string>
+
+    <string name="reporte_Crimen">%1$s
+        El crimen fue descubierto en %2$s. %3$s y %4$s.</string>
+    <string name="reporte_resuelto">El caso esta resuelto</string>
+    <string name="reporte_no_resuelto">El caso no esta resuelto</string>
+    <string name="reporte_sin_sospechoso">no hay sospechoso</string>
+    <string name="reporte_con_sospechoso">el sospechoso es %s.</string>
+    <string name="reporte_asunto">el sospechoso es.</string>
+    <string name="enviar_reporte">Reporte enviado</string>
+</resources>

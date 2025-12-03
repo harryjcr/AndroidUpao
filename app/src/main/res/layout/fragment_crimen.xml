@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp"
+    tools:context=".control.CrimenFragment">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:text="@string/etiqueta_titulo_crimen"/>
+
+    <EditText
+        android:id="@+id/txt_titulo_crimen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:hint="@string/pista_titulo_crimen"
+        android:importantForAutofill="no"
+        android:inputType="text"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:text="@string/etiqueta_detalle_crimen"/>
+
+    <Button
+        android:id="@+id/btn_fecha_crimen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Mer Abr 05 14:20 EST 2022"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="?attr/textAppearanceHeadline5"
+        android:text="@string/etiqueta_hora_crimen"/>
+
+    <Button
+        android:id="@+id/btn_hora_crimen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="02:30 PM"/>
+
+    <CheckBox
+        android:id="@+id/chk_crimen_resuelto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/etiqueta_crimen_resuelto"/>
+
+    <Button
+        android:id="@+id/btn_sospechoso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_sospechoso"/>
+
+    <Button
+        android:id="@+id/btn_llamar_sospechoso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/btn_llamar_sospechoso"/>
+
+    <Button
+        android:id="@+id/btn_reporte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/btn_reporte"/>
+
+    <Button
+        android:id="@+id/btn_registrar_crimen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/btn_registrar_crimen"/>
+
+</LinearLayout>
